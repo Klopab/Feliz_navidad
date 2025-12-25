@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Feliz Navidad amore 💗 </title>
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <main class="container">
+
+    <!-- PROGRESO -->
+    <section class="progress-wrapper">
+      <div class="progress-label">
+        <span>Progreso</span>
+        <span id="progress-text">1 / 5</span>
+      </div>
+
+      <div class="progress-bar">
+        <div class="progress-fill" id="progress-fill"></div>
+      </div>
+    </section>
+
+    <!-- PASO 1 -->
+    <section class="card step active" id="step-1">
+      <h1>Es un pequeño regalo para tu amore.</h1>
+
+      <p>
+        Hice esto para que podai interactuar y ver cosas.<br><br>
+        Es un pequeño camino, donde espero mostrar cuanto te amo.<br><br>
+        Lo podei hacer con calma, no hace falta prisa y mi tortuguita linda<br>
+        Te aaamoooooo 💙
+      </p>
+
+      <button class="btn" id="btn-step-1">Continuar</button>
+    </section>
+
+    <!-- PASO 2 -->
+    <section class="card step" id="step-2">
+      <h1>Esto es algo sencillo, y creo que se nota mucho no?</h1>
+
+      <p>
+        Hay palabras que parecen normales, y yo te he dicho muchas cosas<br>
+        puedes ver que lo que mas siento por ti resalta,<br>
+        Te <span class="secret-word" id="secret-word">amo</span>
+        mucho y siempre lo hare.
+      </p>
+
+      <p class="hidden-message" id="hidden-message">
+        Mi tortuguita linda preciosa. 💗
+      </p>
+
+      <button class="btn hidden" id="btn-step-2">
+        Seguir
+      </button>
+    </section>
+
+    <!-- PASO 3 -->
+<section class="card step" id="step-3">
+  <h1>Tómate un momento…</h1>
+
+  <p>
+    Se que a veces puedo ser menso, y sobretodo impaciente,<br>
+    pero tu serenidad y tranquilidad, tu paz y tu amore valen mucho la pena.
+  </p>
+
+  <div class="press-area" id="press-area">
+    Mantén presionado aquí
+  </div>
+  
+  <div class="hold-progress">
+  <div class="hold-bar" id="hold-bar"></div>
+</div>
+
+  <p class="hidden-message" id="hidden-message-3">
+    A tu lado, el tiempo siempre vale la pena 💗
+  </p>
+
+  <button class="btn hidden" id="btn-step-3">
+    Continuar
+  </button>
+</section>
+
+<section class="step" id="step-4">
+  <h2>Un pequeño reto 💕</h2>
+  <p>Ordena las palabras para descubrir el mensaje</p>
+
+  <div id="word-container">
+    <span class="word">te</span>
+    <span class="word">he amado siempre.</span>
+    <span class="word">nos</span>
+    <span class="word">cuando</span>
+    <span class="word">conocimos</span>
+    <span class="word">desde</span>
+    <span class="word">ese dia</span>
+    <span class="word">y antes</span>
+    <span class="word">Recuerdas </span>
+  </div>
+
+  <p id="ordered-message" class="hidden">
+    💖 Mi amor por ti nunca cambiara y siempre sera eterno <br> recuerda mientras yo exista siempre seras amada mi corazon. 💖
+  </p>
+
+  <button id="btn-step-4" class="hidden">
+    Continuar
+  </button>
+</section>
+
+
+<section class="step" id="step-5">
+  <h2>Una última cosa 💖</h2>
+  <p>Escribe una fecha importante para nosotros</p>
+
+  <input
+    type="text"
+    id="final-code"
+    placeholder="DD/MM"
+    maxlength="5"
+  />
+
+  <button id="check-code">Desbloquear</button>
+
+  <p id="code-error" class="hidden">
+    Mmm… casi, inténtalo otra vez 💕
+  </p>
+
+  <div id="final-letter" class="hidden">
+    <h3>💌 Para ti</h3>
+    <p>
+      Desde ese día todo cambió.<br>
+      Gracias por existir, por quedarte,<br>
+      y por hacer que todo sea mejor conmigo,<br> feliz navidad amore mio.
+    </p>
+  </div>
+</section>
+
+  </main>
+
+ <div id="floating-hearts"></div>
+
+  <!-- Modal -->
+  <div id="photo-modal" class="hidden">
+    <div class="modal-content">
+      <span id="close-modal">×</span>
+      <img id="modal-img" src="" alt="Foto">
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
